@@ -1,3 +1,1 @@
-# Hi, I'm Nisa Keshwani!
-
-I'm an studying CS + Applied Math at Yale University (go bulldogs)! 🐶 
+<a href="https://nisakeshwani.com"><img src="hello.png" width="600" alt="hi, i'm nisa! cs + math @ yale. i want to build things that leave the world a little kinder than i found it. check out my website: nisakeshwani.com"></a>
